@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+scikit-learn
+matplotlib
+joblib
+
+# run (pip install -r requirements.txt) to install all the libraries required
