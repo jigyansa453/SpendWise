@@ -1,71 +1,70 @@
 
 import streamlit as st
 
+
 def apply_styles():
 
     st.markdown("""
     <style>
 
-    /* MAIN BACKGROUND */
+    /* =================================
+       MAIN APPLICATION
+    ================================= */
+
     .stApp {
         background-color: #101A24;
         color: #E7EEF5;
     }
 
     .main .block-container {
-        padding-top: 2rem;
-        padding-bottom: 3rem;
-        max-width: 1200px;
+        max-width: 1500px;
+        padding: 2rem 3rem 3rem 3rem;
     }
 
-    /* HEADINGS */
+    /* =================================
+       HEADINGS
+    ================================= */
+
     h1, h2, h3, h4 {
         color: #E7EEF5 !important;
         font-weight: 700 !important;
     }
 
-    /* GENERAL TEXT */
-    .stApp p,
-    .stApp label,
-    .stApp .stMarkdown {
+    /* General text */
+    .stApp p {
         color: #C3D0DC;
     }
 
-    /* SIDEBAR */
+    /* =================================
+       SIDEBAR
+    ================================= */
+
     section[data-testid="stSidebar"] {
         background-color: #192734;
         border-right: 1px solid #2B3D4C;
     }
 
-    section[data-testid="stSidebar"] * {
-        color: #DCE7EF;
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] label {
+        color: #DCE7EF !important;
     }
 
-    /* CARDS AND FORMS */
+    /* =================================
+       FORMS
+    ================================= */
+
     div[data-testid="stForm"] {
-        background-color: #192734;
+        background-color: #192734 !important;
         padding: 25px;
         border-radius: 16px;
         border: 1px solid #2B3D4C;
         box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
     }
 
-    div[data-testid="stMetric"] {
-        background-color: #192734;
-        border: 1px solid #2B3D4C;
-        padding: 18px;
-        border-radius: 14px;
-    }
+    /* =================================
+       INPUT FIELDS
+    ================================= */
 
-    div[data-testid="stMetricLabel"] {
-        color: #AFC0CE !important;
-    }
-
-    div[data-testid="stMetricValue"] {
-        color: #55C5A0 !important;
-    }
-
-    /* TEXT INPUTS */
     .stTextInput input,
     .stNumberInput input,
     .stDateInput input {
@@ -80,14 +79,16 @@ def apply_styles():
         opacity: 1 !important;
     }
 
-    /* NUMBER INPUT BUTTONS */
     .stNumberInput button {
         background-color: #2B4050 !important;
         color: #FFFFFF !important;
         border-color: #405466 !important;
     }
 
-    /* SELECT BOX */
+    /* =================================
+       DROPDOWN
+    ================================= */
+
     .stSelectbox div[data-baseweb="select"] {
         background-color: #223342 !important;
         border-color: #405466 !important;
@@ -97,7 +98,6 @@ def apply_styles():
         color: #FFFFFF !important;
     }
 
-    /* DROPDOWN MENU */
     div[data-baseweb="popover"],
     div[data-baseweb="menu"] {
         background-color: #223342 !important;
@@ -107,7 +107,10 @@ def apply_styles():
         color: #FFFFFF !important;
     }
 
-    /* BUTTONS */
+    /* =================================
+       BUTTONS
+    ================================= */
+
     div.stButton > button,
     div[data-testid="stFormSubmitButton"] > button {
         background-color: #176B5B !important;
@@ -122,31 +125,93 @@ def apply_styles():
     div[data-testid="stFormSubmitButton"] > button:hover {
         background-color: #21856E !important;
         border-color: #21856E !important;
+        color: #FFFFFF !important;
     }
 
-    /* SUCCESS MESSAGE */
+    /* =================================
+       DASHBOARD METRIC CARDS
+    ================================= */
+
+    div[data-testid="stMetric"] {
+        background-color: #192734 !important;
+        border: 1px solid #2B3D4C !important;
+        border-radius: 16px;
+        padding: 24px !important;
+        min-height: 120px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    div[data-testid="stMetricLabel"] {
+        color: #B8C8D6 !important;
+        font-size: 16px !important;
+    }
+
+    div[data-testid="stMetricValue"] {
+        color: #55C5A0 !important;
+        font-size: 30px !important;
+    }
+
+    /* =================================
+       PROGRESS BAR
+    ================================= */
+
+    div[data-testid="stProgress"] {
+        background-color: #223342 !important;
+        border-radius: 20px;
+    }
+
+    div[data-testid="stProgress"] > div {
+        background-color: #223342 !important;
+    }
+
+    div[data-testid="stProgress"] div[role="progressbar"] {
+        background-color: #176B5B !important;
+    }
+
+    /* =================================
+       SUCCESS AND INFO MESSAGES
+    ================================= */
+
     div[data-testid="stAlert"] {
-        background-color: #183D35 !important;
+        background-color: #192E35 !important;
         border: 1px solid #286D59 !important;
         border-radius: 12px;
     }
 
-    div[data-testid="stAlert"] p,
-    div[data-testid="stAlert"] span {
+    div[data-testid="stAlert"] p {
         color: #A7E4CC !important;
     }
 
-    /* RADIO BUTTONS */
+    /* =================================
+       RADIO BUTTONS
+    ================================= */
+
     .stRadio label {
         color: #E7EEF5 !important;
     }
 
-    /* DIVIDERS */
+    /* =================================
+       DIVIDERS
+    ================================= */
+
     hr {
         border-color: #2B3D4C !important;
     }
 
-    /* LINKS */
+    /* =================================
+       DATA TABLES
+    ================================= */
+
+    div[data-testid="stDataFrame"] {
+        border: 1px solid #2B3D4C;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    /* =================================
+       LINKS
+    ================================= */
+
     a {
         color: #65A9E5 !important;
     }
